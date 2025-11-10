@@ -1,0 +1,16 @@
+H:\Лабораторні\praktichna7\bin\Debug\net8.0-windows\praktichna7.exe
+H:\Лабораторні\praktichna7\bin\Debug\net8.0-windows\praktichna7.deps.json
+H:\Лабораторні\praktichna7\bin\Debug\net8.0-windows\praktichna7.runtimeconfig.json
+H:\Лабораторні\praktichna7\bin\Debug\net8.0-windows\praktichna7.dll
+H:\Лабораторні\praktichna7\bin\Debug\net8.0-windows\praktichna7.pdb
+H:\Лабораторні\praktichna7\obj\Debug\net8.0-windows\praktichna7.Form1.resources
+H:\Лабораторні\praktichna7\obj\Debug\net8.0-windows\praktichna7.csproj.GenerateResource.cache
+H:\Лабораторні\praktichna7\obj\Debug\net8.0-windows\praktichna7.GeneratedMSBuildEditorConfig.editorconfig
+H:\Лабораторні\praktichna7\obj\Debug\net8.0-windows\praktichna7.AssemblyInfoInputs.cache
+H:\Лабораторні\praktichna7\obj\Debug\net8.0-windows\praktichna7.AssemblyInfo.cs
+H:\Лабораторні\praktichna7\obj\Debug\net8.0-windows\praktichna7.csproj.CoreCompileInputs.cache
+H:\Лабораторні\praktichna7\obj\Debug\net8.0-windows\praktichna7.dll
+H:\Лабораторні\praktichna7\obj\Debug\net8.0-windows\refint\praktichna7.dll
+H:\Лабораторні\praktichna7\obj\Debug\net8.0-windows\praktichna7.pdb
+H:\Лабораторні\praktichna7\obj\Debug\net8.0-windows\praktichna7.genruntimeconfig.cache
+H:\Лабораторні\praktichna7\obj\Debug\net8.0-windows\ref\praktichna7.dll
